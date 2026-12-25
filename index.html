@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phạm Trương Ngọc Anh | Marketing, Content & Performance Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Inter"', 'sans-serif'],
+            serif: ['"Instrument Serif"', 'serif'],
+          },
+          colors: {
+            brand: {
+              orange: '#ef4d23',
+              dark: '#0f172a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #f5f4f0; color: #1e293b; font-family: 'Inter', sans-serif; }
+    .serif-italic { font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; }
+    .glass-pill {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(220, 218, 209, 0.8);
+    }
+    .metric-card {
+      background: #ffffff;
+      border: 1px solid #e5e3da;
+      box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.04);
+    }
+    .slider-track {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .slider-track::-webkit-scrollbar { display: none; }
+    .slider-card {
+      flex: 0 0 88%;
+      scroll-snap-align: start;
+    }
+    @media (min-width: 640px) {
+      .slider-card { flex: 0 0 48%; }
+    }
+    @media (min-width: 1024px) {
+      .slider-card { flex: 0 0 31.8%; }
+    }
+    .map-node:hover .map-pin {
+      transform: scale(1.15);
+      background-color: #ef4d23;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand-orange selection:text-white p-2.5 sm:p-4">
+
+  <!-- ==================== 1. HERO VIEWPORT CONTAINER ==================== -->
+  <section class="relative w-full min-h-[calc(100vh-20px)] sm:min-h-[calc(100vh-32px)] overflow-hidden bg-[#dedcd5] rounded-2xl sm:rounded-3xl flex flex-col justify-between border border-[#d3d0c7]">
+    
+    <video
+      class="absolute inset-0 w-full h-full object-cover pointer-events-none opacity-80"
+      autoplay loop muted playsinline preload="auto"
+      poster="https://images.unsplash.com/photo-1557683316-973673baf926?w=1600&q=60"
+    >
+      <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260424_064411_9e9d7f84-9277-41f4-ab10-59172d89e6be.mp4" type="video/mp4" />
+    </video>
+
+    <div class="absolute inset-0 bg-[#f5f4f0]/25 pointer-events-none"></div>
+
+    <div class="relative z-10 flex flex-col h-full justify-between">
+      
+      <!-- NAVBAR -->
+      <header class="flex justify-center pt-4 sm:pt-6 px-2 sm:px-4">
+        <div class="glass-pill rounded-full shadow-xs px-4 py-2 w-full max-w-[980px] flex items-center justify-between gap-3">
+          <a href="#" class="flex items-center gap-2 shrink-0">
+            <svg viewBox="0 0 32 32" class="w-6 h-6 shrink-0">
+              <g fill="#ef4d23">
+                <circle cx="16" cy="16" r="3.5" />
+                <circle cx="26" cy="16" r="3.5" /><circle cx="6" cy="16" r="3.5" />
+                <circle cx="16" cy="26" r="3.5" /><circle cx="16" cy="6" r="3.5" />
+                <circle cx="23.07" cy="23.07" r="3.5" /><circle cx="8.93" cy="8.93" r="3.5" />
+                <circle cx="23.07" cy="8.93" r="3.5" /><circle cx="8.93" cy="23.07" r="3.5" />
+              </g>
+            </svg>
+            <span class="font-extrabold text-sm tracking-tight text-neutral-900 hidden lg:inline whitespace-nowrap">NGỌC ANH</span>
+          </a>
+
+          <nav class="hidden md:flex items-center gap-2.5 lg:gap-4 text-xs lg:text-[13px] text-neutral-600 font-medium whitespace-nowrap overflow-hidden">
+            <a href="#about" class="hover:text-black transition-colors whitespace-nowrap">Về tôi</a>
+            <a href="#journey" class="hover:text-black transition-colors whitespace-nowrap">Hành trình</a>
+            <a href="#tiktok-section" class="hover:text-black transition-colors whitespace-nowrap">TikTok 1.1M+</a>
+            <a href="#mda-reach" class="hover:text-black transition-colors whitespace-nowrap">Bài viết FB</a>
+            <a href="#media-creatives" class="hover:text-black transition-colors whitespace-nowrap">Carousels</a>
+            <a href="#ai-videos" class="hover:text-black transition-colors whitespace-nowrap">Video AI</a>
+            <a href="#tools" class="hover:text-black transition-colors whitespace-nowrap">Công cụ</a>
+            <a href="#bi-dashboard" class="hover:text-black transition-colors whitespace-nowrap">Báo cáo BI</a>
+          </nav>
+
+          <a href="#contact" class="bg-brand-orange text-white rounded-full px-3.5 py-1.5 text-xs sm:text-[13px] font-medium flex items-center gap-1.5 hover:bg-[#d94119] transition shrink-0 whitespace-nowrap">
+            <span>Liên hệ</span>
+            <div class="w-4 h-4 rounded-full bg-white/20 flex items-center justify-center text-[10px]">&rarr;</div>
+          </a>
+        </div>
+      </header>
+
+      <!-- HERO HEADLINE -->
+      <div class="flex flex-col items-center px-4 pt-8 sm:pt-12 pb-6 text-center max-w-4xl mx-auto my-auto">
+        <div class="inline-flex items-center gap-2 bg-white/95 backdrop-blur-xs rounded-full px-4 py-1.5 shadow-2xs border border-[#e5e3db] text-xs font-semibold text-neutral-700 mb-3">
+          <span class="w-2 h-2 rounded-full bg-brand-orange animate-pulse"></span>
+          MARKETING, CONTENT & DIGITAL PORTFOLIO
+        </div>
+
+        <h1 class="text-neutral-900 font-extrabold tracking-tight text-3xl sm:text-5xl md:text-6xl uppercase">
+          Phạm Trương Ngọc Anh
+        </h1>
+
+        <div class="mt-3 text-lg sm:text-2xl text-neutral-800 font-medium">
+          Marketing Executive <span class="text-neutral-400 font-light">|</span> <span class="serif-italic text-brand-orange text-xl sm:text-3xl">Content, Creative &amp; Performance</span>
+        </div>
+
+        <div class="mt-6 sm:mt-7 flex flex-wrap items-center justify-center gap-3">
+          <a href="#journey" class="inline-flex items-center gap-2 bg-brand-dark text-white rounded-full px-6 py-2.5 text-xs sm:text-sm font-medium hover:bg-neutral-800 transition shadow-sm">
+            Xem hành trình nghề nghiệp
+            <span class="w-5 h-5 rounded-full bg-white/15 flex items-center justify-center text-xs">&darr;</span>
+          </a>
+          <a href="https://www.linkedin.com/in/ng%E1%BB%8Dc-anh-006553254/" target="_blank" class="inline-flex items-center gap-2 bg-white text-neutral-800 border border-[#dedcd5] rounded-full px-5 py-2.5 text-xs sm:text-sm font-medium hover:bg-neutral-50 transition shadow-2xs">
+            LinkedIn Profile &nearr;
+          </a>
+        </div>
+      </div>
+
+      <!-- HIGHLIGHT METRICS TRAY -->
+      <div class="px-3 sm:px-6 w-full translate-y-6 sm:translate-y-8">
+        <div class="bg-[#eceae3] rounded-2xl sm:rounded-3xl p-4 sm:p-5 w-full max-w-[920px] mx-auto shadow-md border border-[#dfdcd3] grid grid-cols-2 md:grid-cols-4 gap-3 text-left">
+          <div class="bg-white rounded-xl p-3.5 border border-[#e7e5de]">
+            <span class="text-[11px] font-bold text-brand-orange uppercase">Social Reach</span>
+            <div class="text-2xl font-extrabold text-neutral-900 mt-0.5">1.1M+</div>
+            <p class="text-[11px] text-neutral-500">TikTok Views (Bụi Media)</p>
+          </div>
+          <div class="bg-white rounded-xl p-3.5 border border-[#e7e5de]">
+            <span class="text-[11px] font-bold text-brand-orange uppercase">Campaign Reach</span>
+            <div class="text-2xl font-extrabold text-neutral-900 mt-0.5">10K–44K</div>
+            <p class="text-[11px] text-neutral-500">Organic Views / Bài FB</p>
+          </div>
+          <div class="bg-white rounded-xl p-3.5 border border-[#e7e5de]">
+            <span class="text-[11px] font-bold text-brand-orange uppercase">Academic &amp; Certs</span>
+            <div class="text-2xl font-extrabold text-neutral-900 mt-0.5">GPA 8.54</div>
+            <p class="text-[11px] text-neutral-500">TOEIC 700 • MOS Excel/Word</p>
+          </div>
+          <div class="bg-white rounded-xl p-3.5 border border-[#e7e5de]">
+            <span class="text-[11px] font-bold text-brand-orange uppercase">Data &amp; BI</span>
+            <div class="text-2xl font-extrabold text-neutral-900 mt-0.5">Looker BI</div>
+            <p class="text-[11px] text-neutral-500">Báo cáo số liệu &amp; Ads Dashboard</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 2. MAIN CONTENT ==================== -->
+  <main class="max-w-6xl mx-auto px-3 sm:px-6 pt-20 pb-28 space-y-16">
+
+    <!-- 1. VỀ TÔI & HỌC VẤN + LINK BẢN SCAN GỌN GÀNG -->
+    <section id="about" class="pt-6">
+      <div class="grid md:grid-cols-12 gap-8 items-center metric-card p-6 sm:p-8 rounded-3xl">
+        <div class="md:col-span-4 flex flex-col items-center">
+          <div class="relative w-52 sm:w-56 aspect-[3/4] rounded-2xl overflow-hidden shadow-md border-2 border-white bg-neutral-200">
+            <img 
+              src="anh_tot_nghiep.jpg" 
+              alt="Phạm Trương Ngọc Anh" 
+              class="w-full h-full object-cover object-top"
+              onerror="loadFallback(this, 'anh_tot_nghiep.jpg')"
+            />
+          </div>
+          <span class="text-xs text-neutral-500 font-medium mt-2">Đại học Tôn Đức Thắng (Marketing)</span>
+        </div>
+
+        <div class="md:col-span-8 space-y-3">
+          <div>
+            <span class="text-xs font-bold text-brand-orange tracking-widest uppercase">Hồ sơ ứng viên</span>
+            <h2 class="text-3xl font-extrabold text-neutral-900 mt-0.5">Phạm Trương Ngọc Anh</h2>
+            <p class="text-xs text-neutral-500 font-medium mt-0.5">
+              Cử nhân Quản trị kinh doanh – Chuyên ngành Marketing • Tốt nghiệp Loại Giỏi trước tiến độ • Điểm rèn luyện 100/100
+            </p>
+          </div>
+
+          <p class="text-sm text-neutral-700 leading-relaxed">
+            Tôi định hướng phát triển trong mảng <strong>Marketing &amp; Truyền thông thương hiệu</strong>. Với kinh nghiệm biên soạn nội dung đa kênh, thiết kế ấn phẩm bằng Canva/AI/CapCut, phối hợp tổ chức sự kiện và tổng hợp báo cáo số liệu, tôi sẵn sàng đóng góp vào các chiến dịch truyền thông thực tế của doanh nghiệp.
+          </p>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-2 text-center text-xs">
+            <div class="p-3 rounded-xl bg-[#f5f4f0] border border-[#e5e3da]">
+              <span class="text-neutral-500 block text-[10px]">Tốt nghiệp Giỏi</span>
+              <strong class="text-neutral-900 text-sm">GPA 8.54/10</strong>
+            </div>
+            <div class="p-3 rounded-xl bg-[#f5f4f0] border border-[#e5e3da]">
+              <span class="text-neutral-500 block text-[10px]">Danh hiệu</span>
+              <strong class="text-neutral-900 text-sm">SV 5 Tốt (2 Năm)</strong>
+            </div>
+            <div class="p-3 rounded-xl bg-[#f5f4f0] border border-[#e5e3da]">
+              <span class="text-neutral-500 block text-[10px]">Tin học văn phòng</span>
+              <strong class="text-neutral-900 text-sm">MOS Excel &amp; Word</strong>
+            </div>
+            <div class="p-3 rounded-xl bg-[#f5f4f0] border border-[#e5e3da]">
+              <span class="text-neutral-500 block text-[10px]">Ngoại ngữ</span>
+              <strong class="text-neutral-900 text-sm">TOEIC L&amp;R 700 / S&amp;W 270</strong>
+            </div>
+          </div>
+
+          <!-- DẢI LINK BẢN SCAN GỌN GÀNG CHO NHÀ TUYỂN DỤNG CHECK KỸ -->
+          <div class="pt-2.5 flex flex-wrap items-center gap-2 text-[11px]">
+            <span class="text-neutral-500 font-medium mr-1">Bản scan đối chiếu:</span>
+            <a href="https://drive.google.com/file/d/1TY7X46Z2YtQeG0BeFivSFQzyaM2KigIq/view?usp=sharing" target="_blank" class="px-2.5 py-1 rounded-lg bg-[#f5f4f0] border border-[#dedcd5] text-neutral-700 hover:border-brand-orange hover:text-brand-orange font-medium transition">
+              Bằng Đại học ↗
+            </a>
+            <a href="https://drive.google.com/file/d/1lMtAuQo-larG5P3AbATpBhzqapxLp8CB/view?usp=sharing" target="_blank" class="px-2.5 py-1 rounded-lg bg-[#f5f4f0] border border-[#dedcd5] text-neutral-700 hover:border-brand-orange hover:text-brand-orange font-medium transition">
+              Chứng chỉ MOS ↗
+            </a>
+            <a href="https://drive.google.com/file/d/1jIk6c9wJ_sJszWxAVa-zS-T4dmAtLD6y/view?usp=sharing" target="_blank" class="px-2.5 py-1 rounded-lg bg-[#f5f4f0] border border-[#dedcd5] text-neutral-700 hover:border-brand-orange hover:text-brand-orange font-medium transition">
+              Chứng chỉ TOEIC ↗
+            </a>
+            <a href="https://drive.google.com/file/d/1nCXo8s3NVcTJuc6durx2w6p5yxDNv55U/view?usp=sharing" target="_blank" class="px-2.5 py-1 rounded-lg bg-[#f5f4f0] border border-[#dedcd5] text-neutral-700 hover:border-brand-orange hover:text-brand-orange font-medium transition">
+              NCKH Truyền thông (Cấp Khoa) ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. HÀNH TRÌNH NGHỀ NGHIỆP -->
+    <section id="journey" class="metric-card rounded-3xl p-6 sm:p-10">
+      <div class="mb-10 text-center">
+        <span class="text-xs font-bold text-brand-orange tracking-widest uppercase">Career Milestones</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-neutral-900 mt-1">Hành Trình Nghề Nghiệp</h2>
+      </div>
+
+      <div class="relative max-w-4xl mx-auto">
+        <div class="hidden md:block absolute left-1/2 top-4 bottom-4 w-0.5 bg-gradient-to-b from-[#ef4d23] via-[#dedcd5] to-[#ef4d23] -translate-x-1/2 z-0"></div>
+
+        <div class="space-y-7 md:space-y-10 relative z-10">
+          
+          <!-- TRẠM 1: 2023 - 2024 -->
+          <div class="map-node flex flex-col md:flex-row items-center gap-5">
+            <div class="md:w-1/2 md:text-right">
+              <span class="inline-block text-[11px] font-bold text-brand-orange bg-[#f5f4f0] px-3 py-0.5 rounded-full border border-[#e5e3da] mb-1">2023 – 2024</span>
+              <h3 class="text-base font-bold text-neutral-900">Chi Bộ SV KT-XH 1 &amp; Cuộc Thi Học Thuật</h3>
+              <p class="text-xs text-neutral-600 mt-1 leading-relaxed">
+                CTV Truyền thông: biên soạn nội dung, thiết kế infographic, video và quản lý đăng bài. Ban Tổ chức truyền thông cuộc thi học thuật Bác Hồ.
+              </p>
+            </div>
+            <div class="map-pin w-9 h-9 rounded-full bg-white border-2 border-brand-orange text-brand-orange font-bold text-xs flex items-center justify-center shrink-0 shadow-sm transition-all duration-300">
+              01
+            </div>
+            <div class="md:w-1/2">
+              <div class="p-3 bg-[#f5f4f0] rounded-xl border border-[#e5e3da] text-xs text-neutral-600">
+                🌱 Viết nội dung cộng đồng, thiết kế Canva cơ bản và quản lý lịch xuất bản trên Meta Business Suite.
+              </div>
+            </div>
+          </div>
+
+          <!-- TRẠM 2: 2024 -->
+          <div class="map-node flex flex-col md:flex-row-reverse items-center gap-5">
+            <div class="md:w-1/2 md:text-left">
+              <span class="inline-block text-[11px] font-bold text-brand-orange bg-[#f5f4f0] px-3 py-0.5 rounded-full border border-[#e5e3da] mb-1">2024</span>
+              <h3 class="text-base font-bold text-neutral-900">COEX Vietnam &amp; Trưởng BTC Thiện Nguyện</h3>
+              <p class="text-xs text-neutral-600 mt-1 leading-relaxed">
+                CTV Truyền thông tại COEX Vietnam. Leader tổ chức chương trình thiện nguyện "Ánh Trăng Yêu Thương" (Đồng Nai) và Tiệc Tất niên 2024.
+              </p>
+            </div>
+            <div class="map-pin w-9 h-9 rounded-full bg-white border-2 border-brand-orange text-brand-orange font-bold text-xs flex items-center justify-center shrink-0 shadow-sm transition-all duration-300">
+              02
+            </div>
+            <div class="md:w-1/2 md:text-right">
+              <div class="p-3 bg-[#f5f4f0] rounded-xl border border-[#e5e3da] text-xs text-neutral-600">
+                🎯 Kỹ năng phối hợp đội nhóm, điều phối hậu cần, lên kế hoạch tiến độ và tổ chức sự kiện thực tế.
+              </div>
+            </div>
+          </div>
+
+          <!-- TRẠM 3: 2024 - 2025 -->
+          <div class="map-node flex flex-col md:flex-row items-center gap-5">
+            <div class="md:w-1/2 md:text-right">
+              <span class="inline-block text-[11px] font-bold text-brand-orange bg-[#f5f4f0] px-3 py-0.5 rounded-full border border-[#e5e3da] mb-1">2024 – 2025</span>
+              <h3 class="text-base font-bold text-neutral-900">Sinh Viên Hỗ Trợ Giảng Dạy &amp; Nghiên Cứu Truyền Thông</h3>
+              <p class="text-xs text-neutral-600 mt-1 leading-relaxed">
+                Trợ giảng Bộ môn Marketing TDTU: sắp xếp lịch báo cáo, chuẩn bị tài liệu, ghi nhận sĩ số và tổng hợp bảng điểm. Hoàn thiện đề tài NCKH cấp khoa.
+              </p>
+            </div>
+            <div class="map-pin w-9 h-9 rounded-full bg-white border-2 border-brand-orange text-brand-orange font-bold text-xs flex items-center justify-center shrink-0 shadow-sm transition-all duration-300">
+              03
+            </div>
+            <div class="md:w-1/2">
+              <div class="p-3 bg-[#f5f4f0] rounded-xl border border-[#e5e3da] text-xs text-neutral-600">
+                📊 Tính cẩn trọng cao, xử lý số liệu Excel (MOS Excel/Word) và phân tích insight người xem.
+              </div>
+            </div>
+          </div>
+
+          <!-- TRẠM 4: 11/2025 - 02/2026 -->
+          <div class="map-node flex flex-col md:flex-row-reverse items-center gap-5">
+            <div class="md:w-1/2 md:text-left">
+              <span class="inline-block text-[11px] font-bold text-brand-orange bg-[#f5f4f0] px-3 py-0.5 rounded-full border border-[#e5e3da] mb-1">11/2025 – 02/2026</span>
+              <h3 class="text-base font-bold text-neutral-900">Bụi Media • Kênh TikTok "Bà Kể Cháu Nghe"</h3>
+              <p class="text-xs text-neutral-600 mt-1 leading-relaxed">
+                Định hình kênh từ số 0 (Phase 0 to 1), viết hơn 40+ kịch bản video ngắn. Tối ưu Hook 3s đạt hơn <strong class="text-brand-orange font-extrabold">1.1M+ views tự nhiên</strong> (Top 3 video: 308.2K, 188.6K, 78K views).
+              </p>
+            </div>
+            <div class="map-pin w-9 h-9 rounded-full bg-white border-2 border-brand-orange text-brand-orange font-bold text-xs flex items-center justify-center shrink-0 shadow-sm transition-all duration-300">
+              04
+            </div>
+            <div class="md:w-1/2 md:text-right">
+              <div class="p-3 bg-[#f5f4f0] rounded-xl border border-[#e5e3da] text-xs text-neutral-600">
+                🎬 Làm chủ kỹ thuật kể chuyện, giữ chân người xem (Retention) và viết Creative Brief cho đội sản xuất.
+              </div>
+            </div>
+          </div>
+
+          <!-- TRẠM 5: 01/2026 - 07/2026 -->
+          <div class="map-node flex flex-col md:flex-row items-center gap-5">
+            <div class="md:w-1/2 md:text-right">
+              <span class="inline-block text-[11px] font-bold text-brand-orange bg-[#f5f4f0] px-3 py-0.5 rounded-full border border-[#e5e3da] mb-1">01/2026 – 07/2026</span>
+              <h3 class="text-base font-bold text-neutral-900">Mastering Data Analytics (MDA)</h3>
+              <p class="text-xs text-neutral-600 mt-1 leading-relaxed">
+                Marketing Intern: truyền thông đa kênh (FB, Insta, Threads, Zalo OA), hỗ trợ lớp học offline, soạn thảo báo giá/hợp đồng và tổng hợp báo cáo chiến dịch.
+              </p>
+            </div>
+            <div class="map-pin w-9 h-9 rounded-full bg-white border-2 border-brand-orange text-brand-orange font-bold text-xs flex items-center justify-center shrink-0 shadow-sm transition-all duration-300">
+              05
+            </div>
+            <div class="md:w-1/2">
+              <div class="p-3 bg-[#f5f4f0] rounded-xl border border-[#e5e3da] text-xs text-neutral-600">
+                💡 Tiếp thị định hướng dữ liệu (Data-driven), thiết kế ấn phẩm đồng bộ và phối hợp liên phòng ban.
+              </div>
+            </div>
+          </div>
+
+          <!-- TRẠM 6: 2026 - HIỆN TẠI -->
+          <div class="map-node flex flex-col md:flex-row-reverse items-center gap-5">
+            <div class="md:w-1/2 md:text-left">
+              <span class="inline-block text-[11px] font-bold text-emerald-600 bg-emerald-50 px-3 py-0.5 rounded-full border border-emerald-200 mb-1">2026 • Hiện Tại</span>
+              <h3 class="text-base font-bold text-neutral-900">Cử Nhân Marketing Loại Giỏi Trước Tiến Độ</h3>
+              <p class="text-xs text-neutral-600 mt-1 leading-relaxed">
+                Tốt nghiệp đại học trước thời hạn với GPA 8.54/10, 2 năm liền đạt Sinh viên 5 tốt, TOEIC 700. Sẵn sàng toàn thời gian cho vị trí Marketing!
+              </p>
+            </div>
+            <div class="map-pin w-9 h-9 rounded-full bg-emerald-500 text-white font-bold text-xs flex items-center justify-center shrink-0 shadow-md">
+              ✓
+            </div>
+            <div class="md:w-1/2 md:text-right">
+              <div class="p-3 bg-emerald-50/60 rounded-xl border border-emerald-200 text-xs text-neutral-700">
+                🚀 Sẵn sàng gia nhập vị trí: Nhân viên Marketing / Content Marketing / Brand &amp; Event Executive.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CASE STUDY 1: TIKTOK 1.1M+ VIEWS -->
+    <section id="tiktok-section" class="metric-card rounded-3xl p-6 sm:p-10">
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#f5f4f0] text-xs font-semibold text-neutral-800 border border-[#e5e3db]">
+          Case Study 01 • Bụi Media (11/2025 – 02/2026)
+        </span>
+        <a href="https://www.tiktok.com/@b.k.chu.nghe5?is_from_webapp=1&sender_device=pc" target="_blank" class="text-xs sm:text-sm font-semibold text-brand-orange hover:underline flex items-center gap-1">
+          Xem kênh TikTok thực tế &rarr;
+        </a>
+      </div>
+
+      <div class="grid md:grid-cols-12 gap-8 items-start">
+        <div class="md:col-span-6 space-y-4">
+          <h3 class="text-2xl sm:text-3xl font-extrabold text-neutral-900 leading-tight">
+            <span class="text-brand-orange font-black">1.1M+</span> Lượt Xem Tự Nhiên Kênh TikTok "Bà Kể Cháu Nghe"
+          </h3>
+          <p class="text-neutral-600 text-sm leading-relaxed">
+            Đảm nhiệm vai trò <strong>Cộng tác viên viết kịch bản</strong> trong giai đoạn đặt nền móng đầu tiên (Phase 0 to 1). Tham gia xây dựng tuyến nhân vật, tone &amp; mood, tối ưu kỹ thuật <strong>Hook 3 giây đầu</strong> giúp kênh giữ chân người xem và bứt phá lượng view tự nhiên mà <strong>không sử dụng ngân sách quảng cáo</strong>.
+          </p>
+
+          <div class="p-4 rounded-xl bg-[#f5f4f0] border border-[#e5e3da] text-xs text-neutral-700 leading-relaxed mb-4">
+            🎯 <strong>Insight liên kết với Marketing &amp; Content:</strong> Nắm bắt nhịp kể chuyện và điểm chạm cảm xúc của video ngắn giúp tôi dễ dàng chuyển hóa thông điệp thương hiệu thành nội dung có độ phủ tự nhiên cao và tối ưu CTR cho bài quảng cáo.
+          </div>
+
+          <div class="space-y-2.5 pt-1">
+            <div class="p-3.5 bg-[#f5f4f0] rounded-xl border border-[#e5e3da] flex items-center justify-between">
+              <div>
+                <span class="text-[10px] uppercase font-bold text-brand-orange">Video Top 1 • Đã ghim</span>
+                <div class="text-xs font-bold text-neutral-900 mt-0.5">Chiếc "máy lạnh" của ông bà xưa</div>
+              </div>
+              <div class="text-xl font-black text-neutral-900">308,2K <span class="text-xs font-normal text-neutral-500">views</span></div>
+            </div>
+
+            <div class="p-3.5 bg-[#f5f4f0] rounded-xl border border-[#e5e3da] flex items-center justify-between">
+              <div>
+                <span class="text-[10px] uppercase font-bold text-brand-orange">Video Top 2 • Đã ghim</span>
+                <div class="text-xs font-bold text-neutral-900 mt-0.5">Hoán đổi Elsa phiên bản nhiều gàu</div>
+              </div>
+              <div class="text-xl font-black text-neutral-900">188,6K <span class="text-xs font-normal text-neutral-500">views</span></div>
+            </div>
+
+            <div class="p-3.5 bg-[#f5f4f0] rounded-xl border border-[#e5e3da] flex items-center justify-between">
+              <div>
+                <span class="text-[10px] uppercase font-bold text-brand-orange">Video Top 3 • Đã ghim</span>
+                <div class="text-xs font-bold text-neutral-900 mt-0.5">Mái tóc "ổ quạ"</div>
+              </div>
+              <div class="text-xl font-black text-neutral-900">78,0K <span class="text-xs font-normal text-neutral-500">views</span></div>
+            </div>
+          </div>
+
+          <p class="text-[11px] text-neutral-500">
+            * Hàng loạt kịch bản khác vượt mốc tương tác cao: <em>Áo ngoại keo lỳ (52K), Bác sĩ online (42.5K), Siêu sale lỗ nặng (36.6K)...</em>
+          </p>
+        </div>
+
+        <div class="md:col-span-6 flex flex-col items-center">
+          <div class="rounded-2xl overflow-hidden border border-[#dedcd5] shadow-md w-full max-w-[420px] bg-neutral-100">
+            <img 
+              src="tiktok_ba_ke_chau_nghe.jpg" 
+              alt="Kênh TikTok Bà Kể Cháu Nghe" 
+              class="w-full h-auto object-cover"
+              onerror="loadFallback(this, 'tiktok_ba_ke_chau_nghe.jpg')"
+            />
+          </div>
+          <span class="text-[11px] text-neutral-500 mt-2 font-medium">Ảnh chụp thực tế: Kênh @b.k.chu.nghe5 và các video triệu views</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. DỰ ÁN 02: REACH FACEBOOK FANPAGE MDA -->
+    <section id="mda-reach" class="metric-card rounded-3xl p-6 sm:p-10">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#f5f4f0] text-xs font-semibold text-neutral-800 border border-[#e5e3db]">
+          Dự án 02 • Mastering Data Analytics (01/2026 – 07/2026)
+        </span>
+        <span class="text-xs text-neutral-500 font-medium">Marketing Intern</span>
+      </div>
+
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-neutral-900 mb-2">
+        Sáng Tạo Nội Dung Chuyên Môn &amp; Hiệu Quả Tiếp Cận Người Dùng
+      </h2>
+      <p class="text-neutral-600 text-sm leading-relaxed mb-8 max-w-3xl">
+        Chuyển hóa các bài toán kinh doanh và khái niệm công nghệ thành nội dung trực quan, thu hút hàng chục nghìn lượt tiếp cận tự nhiên và hỗ trợ tăng trưởng chiêu sinh trên Facebook Fanpage:
+      </p>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Post 1: 11.1K views -->
+        <div class="bg-[#f5f4f0] rounded-2xl overflow-hidden border border-[#e5e3da] flex flex-col justify-between shadow-2xs">
+          <div class="aspect-[16/9] w-full overflow-hidden bg-neutral-200 border-b border-[#e5e3da]">
+            <img src="bai_viet_so_1.png" alt="Báo cáo bài viết 4 cây tài chính" class="w-full h-full object-cover object-top" onerror="loadFallback(this, 'bai_viet_so_1.png')" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="text-2xl font-black text-neutral-900 mb-0.5">11,1K <span class="text-xs font-normal text-neutral-500">views</span></div>
+              <div class="text-[11px] font-bold text-brand-orange uppercase mb-2">7,6K NGƯỜI XEM • 171 TƯƠNG TÁC</div>
+              <h4 class="font-bold text-neutral-900 text-sm mb-2 leading-snug">4 "Cây tài chính" người làm Finance nên thuộc</h4>
+            </div>
+            <a href="https://www.facebook.com/share/p/1BCQozQ7BH/" target="_blank" class="inline-flex items-center gap-1 text-xs font-bold text-brand-orange hover:underline pt-3 border-t border-[#e2e0d8] mt-3">
+              Xem bài trên Facebook &nearr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Post 2: 34.9K views -->
+        <div class="bg-[#f5f4f0] rounded-2xl overflow-hidden border border-[#e5e3da] flex flex-col justify-between shadow-2xs">
+          <div class="aspect-[16/9] w-full overflow-hidden bg-neutral-200 border-b border-[#e5e3da]">
+            <img src="bai_viet_so_2.png" alt="Báo cáo bài viết Skill AI" class="w-full h-full object-cover object-top" onerror="loadFallback(this, 'bai_viet_so_2.png')" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="text-2xl font-black text-neutral-900 mb-0.5">34,9K <span class="text-xs font-normal text-neutral-500">views</span></div>
+              <div class="text-[11px] font-bold text-brand-orange uppercase mb-2">23,2K NGƯỜI XEM • 330 TƯƠNG TÁC</div>
+              <h4 class="font-bold text-neutral-900 text-sm mb-2 leading-snug">Thiết kế Skill: "Lớp gạch" đầu tiên xây dựng Agentic BI</h4>
+            </div>
+            <a href="https://www.facebook.com/share/p/1EZnwvxJbS/" target="_blank" class="inline-flex items-center gap-1 text-xs font-bold text-brand-orange hover:underline pt-3 border-t border-[#e2e0d8] mt-3">
+              Xem bài trên Facebook &nearr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Post 3: 44.5K views -->
+        <div class="bg-[#f5f4f0] rounded-2xl overflow-hidden border border-[#e5e3da] flex flex-col justify-between shadow-2xs">
+          <div class="aspect-[16/9] w-full overflow-hidden bg-neutral-200 border-b border-[#e5e3da]">
+            <img src="bai_viet_so_3.png" alt="Báo cáo bài viết MCP" class="w-full h-full object-cover object-top" onerror="loadFallback(this, 'bai_viet_so_3.png')" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="text-2xl font-black text-neutral-900 mb-0.5">44,5K <span class="text-xs font-normal text-neutral-500">views</span></div>
+              <div class="text-[11px] font-bold text-brand-orange uppercase mb-2">29,1K NGƯỜI XEM • ĐỈNH TIẾP CẬN</div>
+              <h4 class="font-bold text-neutral-900 text-sm mb-2 leading-snug">MCP là gì? Vì sao học Agentic AI không thể thiếu MCP?</h4>
+            </div>
+            <a href="https://www.facebook.com/share/p/1EcQAWHjcB/" target="_blank" class="inline-flex items-center gap-1 text-xs font-bold text-brand-orange hover:underline pt-3 border-t border-[#e2e0d8] mt-3">
+              Xem bài trên Facebook &nearr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CAROUSELS & THIẾT KẾ ĐỒ HỌA -->
+    <section id="media-creatives" class="space-y-8 sm:space-y-12">
+      <div>
+        <span class="text-xs font-bold text-brand-orange tracking-widest uppercase">CONTENT DESIGN &amp; DISTRIBUTION</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-neutral-900 mt-1">Carousels &amp; Thiết Kế Đồ Họa</h2>
+        <p class="text-xs text-neutral-500 mt-1">Bộ chuỗi bài Carousel chuẩn format lướt 3 thẻ mượt mà, đi kèm Banner ưu đãi/tuyển sinh và Infographics khổ lớn</p>
+      </div>
+
+      <!-- CAROUSEL BỘ 1 -->
+      <div class="p-6 sm:p-8 rounded-3xl metric-card">
+        <div class="flex items-center justify-between mb-4">
+          <div>
+            <h3 class="text-lg sm:text-xl font-bold text-neutral-900">Bộ Carousel 1: 4 Cấp Độ Phân Tích Tài Chính</h3>
+            <p class="text-xs sm:text-sm text-neutral-500 mt-0.5">Từ Descriptive, Diagnostic đến Predictive &amp; Prescriptive</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button onclick="scrollTrack('track-c1', -380)" class="w-9 h-9 rounded-full bg-white border border-[#e5e3da] text-neutral-800 hover:bg-neutral-100 flex items-center justify-center font-bold text-base shadow-2xs">‹</button>
+            <button onclick="scrollTrack('track-c1', 380)" class="w-9 h-9 rounded-full bg-white border border-[#e5e3da] text-neutral-800 hover:bg-neutral-100 flex items-center justify-center font-bold text-base shadow-2xs">›</button>
+          </div>
+        </div>
+
+        <div id="track-c1" class="slider-track gap-4 py-2">
+          <div class="slider-card bg-white rounded-2xl p-4 border border-[#e5e3da] shadow-sm flex flex-col justify-between">
+            <span class="text-xs font-bold text-brand-orange block mb-2">Slide 1 • Bìa Tổng quan</span>
+            <div class="aspect-square bg-neutral-100 rounded-xl overflow-hidden border border-neutral-100 flex items-center justify-center">
+              <img src="carousel_cap_do_1.jpg" alt="Slide 1" class="w-full h-full object-contain" onerror="loadFallback(this, 'carousel_cap_do_1.jpg')">
+            </div>
+          </div>
+          <div class="slider-card bg-white rounded-2xl p-4 border border-[#e5e3da] shadow-sm flex flex-col justify-between">
+            <span class="text-xs font-bold text-brand-orange block mb-2">Slide 2 • Descriptive (Mô tả)</span>
+            <div class="aspect-square bg-neutral-100 rounded-xl overflow-hidden border border-neutral-100 flex items-center justify-center">
+              <img src="carousel_cap_do_2.jpg" alt="Slide 2" class="w-full h-full object-contain" onerror="loadFallback(this, 'carousel_cap_do_2.jpg')">
+            </div>
+          </div>
+          <div class="slider-card bg-white rounded-2xl p-4 border border-[#e5e3da] shadow-sm flex flex-col justify-between">
+            <span class="text-xs font-bold text-brand-orange block mb-2">Slide 3 • Diagnostic (Chẩn đoán)</span>
+            <div class="aspect-square bg-neutral-100 rounded-xl overflow-hidden border border-neutral-100 flex items-center justify-center">
+              <img src="carousel_cap_do_3.jpg" alt="Slide 3" class="w-full h-full object-contain" onerror="loadFallback(this, 'carousel_cap_do_3.jpg')">
+            </div>
+          </div>
+          <div class="slider-card bg-white rounded-2xl p-4 border border-[#e5e3da] shadow-sm flex flex-col justify-between">
+            <span class="text-xs font-bold text-brand-orange block mb-2">Slide 4 • Predictive (Dự báo)</span>
+            <div class="aspect-square bg-neutral-100 rounded-xl overflow-hidden border border-neutral-100 flex items-center justify-center">
+              <img src="carousel_cap_do_4.jpg" alt="Slide 4" class="w-full h-full object-contain" onerror="loadFallback(this, 'carousel_cap_do_4.jpg')">
+            </div>
+          </div>
+          <div class="slider-card bg-white rounded-2xl p-4 border border-[#e5e3da] shadow-sm flex flex-col justify-between">
+            <span class="text-xs font-bold text-brand-orange block mb-2">Slide 5 • Prescriptive (Đề xuất)</span>
+            <div class="aspect-square bg-neutral-100 rounded-xl overflow-hidden border border-neutral-100 flex items-center justify-center">
+              <img src="carousel_cap_do_5.jpg" alt="Slide 5" class="w-full h-full object-contain" onerror="loadFallback(this, 'carousel_cap_do_5.jpg')">
+            </div>
+          </div>
+          <div class="slider-card bg-white rounded-2xl p-4 border border-[#e5e3da] shadow-sm flex flex-col justify-between">
+            <span class="text-xs font-bold text-brand-orange block mb-2">Slide 6 • Lộ trình thực thi</span>
+            <div class="aspect-square bg-neutral-100 rounded-xl overflow-hidden border border-neutral-100 flex items-center justify-center">
+              <img src="carousel_cap_do_6.jpg" alt="Slide 6" class="w-full h-full object-contain" onerror="loadFallback(this, 'carousel_cap_do_6.jpg')">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CAROUSEL BỘ 2 -->
+      <div class="p-6 sm:p-8 rounded-3xl metric-card">
+        <div class="flex items-center justify-between mb-4">
+          <div>
+            <h3 class="text-lg sm:text-xl font-bold text-neutral-900">Bộ Carousel 2: 4 Nhóm Chỉ Số Tài Chính Doanh Nghiệp</h3>
+            <p class="text-xs sm:text-sm text-neutral-500 mt-0.5">Thanh khoản, Đòn bẩy, Sinh lời và Mô hình DuPont</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button onclick="scrollTrack('track-c2', -380)" class="w-9 h-9 rounded-full bg-white border border-[#e5e3da] text-neutral-800 hover:bg-neutral-100 flex items-center justify-center font-bold text-base shadow-2xs">‹</button>
+            <button onclick="scrollTrack('track-c2', 380)" class="w-9 h-9 rounded-full bg-white border border-[#e5e3da] text-neutral-800 hover:bg-neutral-100 flex items-center justify-center font-bold text-base shadow-2xs">›</button>
+          </div>
+        </div>
+
+        <div id="track-c2" class="slider-track gap-4 py-2">
+          <div class="slider-card bg-white rounded-2xl p-4 border border-[#e5e3da] shadow-sm flex flex-col justify-between">
+            <span class="text-xs font-bold text-brand-orange block mb-2">Slide 1 • Giới thiệu</span>
+            <div class="aspect-square bg-neutral-100 rounded-xl overflow-hidden border border-neutral-100 flex items-center justify-center">
+              <img src="carousel_nhom_tc_1.jpg" alt="Slide 1" class="w-full h-full object-contain" onerror="loadFallback(this, 'carousel_nhom_tc_1.jpg')">
+            </div>
+          </div>
+          <div class="slider-card bg-white rounded-2xl p-4 border border-[#e5e3da] shadow-sm flex flex-col justify-between">
+            <span class="text-xs font-bold text-brand-orange block mb-2">Slide 2 • Thanh khoản (Liquidity)</span>
+            <div class="aspect-square bg-neutral-100 rounded-xl overflow-hidden border border-neutral-100 flex items-center justify-center">
+              <img src="carousel_nhom_tc_2.jpg" alt="Slide 2" class="w-full h-full object-contain" onerror="loadFallback(this, 'carousel_nhom_tc_2.jpg')">
+            </div>
+          </div>
+          <div class="slider-card bg-white rounded-2xl p-4 border border-[#e5e3da] shadow-sm flex flex-col justify-between">
+            <span class="text-xs font-bold text-brand-orange block mb-2">Slide 3 • Đòn bẩy (Leverage)</span>
+            <div class="aspect-square bg-neutral-100 rounded-xl overflow-hidden border border-neutral-100 flex items-center justify-center">
+              <img src="carousel_nhom_tc_3.jpg" alt="Slide 3" class="w-full h-full object-contain" onerror="loadFallback(this, 'carousel_nhom_tc_3.jpg')">
+            </div>
+          </div>
+          <div class="slider-card bg-white rounded-2xl p-4 border border-[#e5e3da] shadow-sm flex flex-col justify-between">
+            <span class="text-xs font-bold text-brand-orange block mb-2">Slide 4 • Hiệu quả hoạt động</span>
+            <div class="aspect-square bg-neutral-100 rounded-xl overflow-hidden border border-neutral-100 flex items-center justify-center">
+              <img src="carousel_nhom_tc_4.jpg" alt="Slide 4" class="w-full h-full object-contain" onerror="loadFallback(this, 'carousel_nhom_tc_4.jpg')">
+            </div>
+          </div>
+          <div class="slider-card bg-white rounded-2xl p-4 border border-[#e5e3da] shadow-sm flex flex-col justify-between">
+            <span class="text-xs font-bold text-brand-orange block mb-2">Slide 5 • Sinh lời (Profitability)</span>
+            <div class="aspect-square bg-neutral-100 rounded-xl overflow-hidden border border-neutral-100 flex items-center justify-center">
+              <img src="carousel_nhom_tc_5.jpg" alt="Slide 5" class="w-full h-full object-contain" onerror="loadFallback(this, 'carousel_nhom_tc_5.jpg')">
+            </div>
+          </div>
+          <div class="slider-card bg-white rounded-2xl p-4 border border-[#e5e3da] shadow-sm flex flex-col justify-between">
+            <span class="text-xs font-bold text-brand-orange block mb-2">Slide 6 • Mô hình DuPont</span>
+            <div class="aspect-square bg-neutral-100 rounded-xl overflow-hidden border border-neutral-100 flex items-center justify-center">
+              <img src="carousel_nhom_tc_6.jpg" alt="Slide 6" class="w-full h-full object-contain" onerror="loadFallback(this, 'carousel_nhom_tc_6.jpg')">
+            </div>
+          </div>
+          <div class="slider-card bg-white rounded-2xl p-4 border border-[#e5e3da] shadow-sm flex flex-col justify-between">
+            <span class="text-xs font-bold text-brand-orange block mb-2">Slide 7 • Ứng dụng Doanh nghiệp</span>
+            <div class="aspect-square bg-neutral-100 rounded-xl overflow-hidden border border-neutral-100 flex items-center justify-center">
+              <img src="carousel_nhom_tc_7.jpg" alt="Slide 7" class="w-full h-full object-contain" onerror="loadFallback(this, 'carousel_nhom_tc_7.jpg')">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BANNER LỚN VÀ INFOGRAPHIC KỸ THUẬT AI LỚN -->
+      <div class="grid md:grid-cols-2 gap-8">
+        
+        <!-- BANNER KHỔ LỚN -->
+        <div class="p-6 sm:p-8 rounded-3xl metric-card">
+          <div class="flex items-center justify-between mb-4">
+            <div>
+              <span class="text-[10px] font-bold text-brand-orange uppercase">BANNER QUẢNG CÁO &amp; KHUYẾN MÃI</span>
+              <h4 class="font-bold text-sm sm:text-base text-neutral-900">Hệ Thống Banner Đa Kênh (Early Bird / Countdown)</h4>
+            </div>
+            <div class="flex items-center gap-2">
+              <button onclick="scrollTrack('track-banner', -340)" class="w-8 h-8 rounded-full bg-white border border-[#e5e3da] text-neutral-800 hover:bg-neutral-100 flex items-center justify-center font-bold text-sm shadow-2xs">‹</button>
+              <button onclick="scrollTrack('track-banner', 340)" class="w-8 h-8 rounded-full bg-white border border-[#e5e3da] text-neutral-800 hover:bg-neutral-100 flex items-center justify-center font-bold text-sm shadow-2xs">›</button>
+            </div>
+          </div>
+
+          <div id="track-banner" class="slider-track gap-4 py-1">
+            <div class="flex-none w-[90%] sm:w-[85%] bg-white rounded-xl p-3 border border-[#e5e3da] shadow-2xs">
+              <span class="text-[10px] font-bold text-neutral-500 block mb-1">Banner Khóa AAA+FA</span>
+              <div class="aspect-[16/9] bg-neutral-100 rounded-lg overflow-hidden flex items-center justify-center">
+                <img src="banner_khoa_aaa_fa.jpg" alt="Banner AAA+FA" class="w-full h-full object-contain" onerror="loadFallback(this, 'banner_khoa_aaa_fa.jpg')">
+              </div>
+            </div>
+            <div class="flex-none w-[90%] sm:w-[85%] bg-white rounded-xl p-3 border border-[#e5e3da] shadow-2xs">
+              <span class="text-[10px] font-bold text-neutral-500 block mb-1">Banner Countdown 7 Ngày</span>
+              <div class="aspect-[16/9] bg-neutral-100 rounded-lg overflow-hidden flex items-center justify-center">
+                <img src="banner_countdown.jpg" alt="Countdown" class="w-full h-full object-contain" onerror="loadFallback(this, 'banner_countdown.jpg')">
+              </div>
+            </div>
+            <div class="flex-none w-[90%] sm:w-[85%] bg-white rounded-xl p-3 border border-[#e5e3da] shadow-2xs">
+              <span class="text-[10px] font-bold text-neutral-500 block mb-1">Early Bird Khóa AAA</span>
+              <div class="aspect-[16/9] bg-neutral-100 rounded-lg overflow-hidden flex items-center justify-center">
+                <img src="banner_early_bird_aaa.jpg" alt="Early bird AAA" class="w-full h-full object-contain" onerror="loadFallback(this, 'banner_early_bird_aaa.jpg')">
+              </div>
+            </div>
+            <div class="flex-none w-[90%] sm:w-[85%] bg-white rounded-xl p-3 border border-[#e5e3da] shadow-2xs">
+              <span class="text-[10px] font-bold text-neutral-500 block mb-1">Chiến Dịch Early Bird</span>
+              <div class="aspect-[16/9] bg-neutral-100 rounded-lg overflow-hidden flex items-center justify-center">
+                <img src="banner_early_bird.jpg" alt="Early bird" class="w-full h-full object-contain" onerror="loadFallback(this, 'banner_early_bird.jpg')">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- INFOGRAPHICS AI KHỔ LỚN -->
+        <div class="p-6 sm:p-8 rounded-3xl metric-card">
+          <div class="flex items-center justify-between mb-4">
+            <div>
+              <span class="text-[10px] font-bold text-brand-orange uppercase">INFOGRAPHICS AI</span>
+              <h4 class="font-bold text-sm sm:text-base text-neutral-900">Mô Hình Dữ Liệu &amp; Agentic AI</h4>
+            </div>
+            <div class="flex items-center gap-2">
+              <button onclick="scrollTrack('track-ai', -340)" class="w-8 h-8 rounded-full bg-white border border-[#e5e3da] text-neutral-800 hover:bg-neutral-100 flex items-center justify-center font-bold text-sm shadow-2xs">‹</button>
+              <button onclick="scrollTrack('track-ai', 340)" class="w-8 h-8 rounded-full bg-white border border-[#e5e3da] text-neutral-800 hover:bg-neutral-100 flex items-center justify-center font-bold text-sm shadow-2xs">›</button>
+            </div>
+          </div>
+
+          <div id="track-ai" class="slider-track gap-4 py-1">
+            <div class="flex-none w-[90%] sm:w-[85%] bg-white rounded-xl p-3 border border-[#e5e3da] shadow-2xs">
+              <span class="text-[10px] font-bold text-neutral-500 block mb-1">Model Tài Chính 3 Lớp</span>
+              <div class="aspect-[16/9] bg-neutral-100 rounded-lg overflow-hidden flex items-center justify-center">
+                <img src="anh_ai_model_tai_chinh.jpg" alt="Model tài chính" class="w-full h-full object-contain" onerror="loadFallback(this, 'anh_ai_model_tai_chinh.jpg')">
+              </div>
+            </div>
+            <div class="flex-none w-[90%] sm:w-[85%] bg-white rounded-xl p-3 border border-[#e5e3da] shadow-2xs">
+              <span class="text-[10px] font-bold text-neutral-500 block mb-1">Mô Hình DuPont</span>
+              <div class="aspect-[16/9] bg-neutral-100 rounded-lg overflow-hidden flex items-center justify-center">
+                <img src="anh_ai_dupont.jpg" alt="Mô hình Dupont" class="w-full h-full object-contain" onerror="loadFallback(this, 'anh_ai_dupont.jpg')">
+              </div>
+            </div>
+            <div class="flex-none w-[90%] sm:w-[85%] bg-white rounded-xl p-3 border border-[#e5e3da] shadow-2xs">
+              <span class="text-[10px] font-bold text-neutral-500 block mb-1">Framework 4D AI Agent</span>
+              <div class="aspect-[16/9] bg-neutral-100 rounded-lg overflow-hidden flex items-center justify-center">
+                <img src="anh_ai_framework_4d.jpg" alt="Framework 4D" class="w-full h-full object-contain" onerror="loadFallback(this, 'anh_ai_framework_4d.jpg')">
+              </div>
+            </div>
+            <div class="flex-none w-[90%] sm:w-[85%] bg-white rounded-xl p-3 border border-[#e5e3da] shadow-2xs">
+              <span class="text-[10px] font-bold text-neutral-500 block mb-1">Vấn Đề Thường Gặp Khi Dùng AI</span>
+              <div class="aspect-[16/9] bg-neutral-100 rounded-lg overflow-hidden flex items-center justify-center">
+                <img src="anh_ai_van_de.jpg" alt="Vấn đề khi dùng AI" class="w-full h-full object-contain" onerror="loadFallback(this, 'anh_ai_van_de.jpg')">
+              </div>
+            </div>
+            <div class="flex-none w-[90%] sm:w-[85%] bg-white rounded-xl p-3 border border-[#e5e3da] shadow-2xs">
+              <span class="text-[10px] font-bold text-neutral-500 block mb-1">Job Agentic AI Analytics</span>
+              <div class="aspect-[16/9] bg-neutral-100 rounded-lg overflow-hidden flex items-center justify-center">
+                <img src="anh_ai_job_agentic.jpg" alt="Job Agentic AI" class="w-full h-full object-contain" onerror="loadFallback(this, 'anh_ai_job_agentic.jpg')">
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. VIDEO 100% SẢN XUẤT BẰNG AI -->
+    <section id="ai-videos" class="metric-card rounded-3xl p-6 sm:p-10">
+      <div class="mb-8">
+        <span class="text-xs font-bold text-brand-orange tracking-widest uppercase">Short-form Video Production with AI</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-neutral-900 mt-1">Video Ngắn Ứng Dụng Công Nghệ AI</h2>
+        <p class="text-xs text-neutral-500 mt-1">Quy trình sản xuất nhanh: Tạo nhân vật AI (HeyGen/Claude Design), Voice AI (ElevenLabs), Auto-caption và biên tập CapCut</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-4 bg-[#f5f4f0] rounded-2xl border border-[#e5e3da] flex flex-col items-center">
+          <div class="w-full aspect-[9/16] rounded-xl overflow-hidden bg-black mb-3 flex items-center justify-center shadow-xs">
+            <iframe 
+              src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F3587461858097924%2F&show_text=false&width=267&t=0" 
+              class="w-full h-full border-0" 
+              scrolling="no" 
+              frameborder="0" 
+              allowfullscreen="true" 
+              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+            </iframe>
+          </div>
+          <span class="text-xs font-bold text-neutral-800 text-center mb-1">Video AI Reel 01</span>
+          <a href="https://www.facebook.com/share/v/1DGhd4MTJt/" target="_blank" class="text-[11px] font-semibold text-brand-orange hover:underline">
+            Mở xem trên Facebook &nearr;
+          </a>
+        </div>
+
+        <div class="p-4 bg-[#f5f4f0] rounded-2xl border border-[#e5e3da] flex flex-col items-center">
+          <div class="w-full aspect-[9/16] rounded-xl overflow-hidden bg-black mb-3 flex items-center justify-center shadow-xs">
+            <iframe 
+              src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1364458165612168%2F&show_text=false&width=267&t=0" 
+              class="w-full h-full border-0" 
+              scrolling="no" 
+              frameborder="0" 
+              allowfullscreen="true" 
+              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+            </iframe>
+          </div>
+          <span class="text-xs font-bold text-neutral-800 text-center mb-1">Video AI Reel 02</span>
+          <a href="https://www.facebook.com/share/r/1CFYXq5XR9/" target="_blank" class="text-[11px] font-semibold text-brand-orange hover:underline">
+            Mở xem trên Facebook &nearr;
+          </a>
+        </div>
+
+        <div class="p-4 bg-[#f5f4f0] rounded-2xl border border-[#e5e3da] flex flex-col items-center">
+          <div class="w-full aspect-[9/16] rounded-xl overflow-hidden bg-black mb-3 flex items-center justify-center shadow-xs">
+            <iframe 
+              src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1018902104413896%2F&show_text=false&width=267&t=0" 
+              class="w-full h-full border-0" 
+              scrolling="no" 
+              frameborder="0" 
+              allowfullscreen="true" 
+              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+            </iframe>
+          </div>
+          <span class="text-xs font-bold text-neutral-800 text-center mb-1">Video AI Reel 03</span>
+          <a href="https://www.facebook.com/share/v/1Bo83Arzdp/" target="_blank" class="text-[11px] font-semibold text-brand-orange hover:underline">
+            Mở xem trên Facebook &nearr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LIVE DASHBOARD LOOKER STUDIO -->
+    <section id="bi-dashboard" class="metric-card rounded-3xl p-6 sm:p-10">
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#f5f4f0] text-xs font-semibold text-neutral-800 border border-[#e5e3db]">
+          Dự án BI • Performance Marketing
+        </span>
+        <a href="https://datastudio.google.com/reporting/f63d19fc-4d24-4b51-9feb-1e8f9b3923a0" target="_blank" class="text-xs sm:text-sm font-semibold text-brand-orange hover:underline flex items-center gap-1">
+          Mở xem toàn màn hình trên Looker Studio &rarr;
+        </a>
+      </div>
+
+      <h3 class="text-2xl sm:text-3xl font-extrabold text-neutral-900 mb-2">
+        Facebook Ads Performance Tracking Dashboard
+      </h3>
+      <p class="text-neutral-600 text-sm leading-relaxed mb-6">
+        Bảng theo dõi hiệu quả quảng cáo Facebook kết nối trực tiếp từ Google Sheets sang Looker Studio để tự động cập nhật số liệu. Tôi tính các chỉ số như CPA, CTR, CPC theo tổng số liệu (lấy tổng chia tổng) để con số chính xác hơn, giúp dễ nhìn chi phí và hiệu quả từng chiến dịch.
+      </p>
+
+      <div class="w-full aspect-[16/10] rounded-2xl overflow-hidden border border-[#e5e3da] bg-[#faf9f6] mb-6 relative shadow-inner">
+        <iframe 
+          src="https://lookerstudio.google.com/embed/reporting/f63d19fc-4d24-4b51-9feb-1e8f9b3923a0/page/1M" 
+          frameborder="0" 
+          style="border:0" 
+          allowfullscreen 
+          class="w-full h-full">
+        </iframe>
+      </div>
+    </section>
+
+    <!-- 8. BỘ CÔNG CỤ THỰC THI (TECH STACK) -->
+    <section id="tools" class="metric-card rounded-3xl p-6 sm:p-10">
+      <div class="mb-8">
+        <span class="text-xs font-bold text-brand-orange tracking-widest uppercase">Kỹ năng &amp; Năng lực thực thi</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-neutral-900 mt-1">Bộ Công Cụ Làm Việc (Tech Stack)</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="p-5 rounded-2xl bg-[#f5f4f0] border border-[#e5e3da]">
+          <span class="text-brand-orange font-bold text-xs uppercase block mb-2">01. Creative &amp; Social</span>
+          <h4 class="font-bold text-neutral-900 text-sm mb-3">Đồ họa &amp; Video ngắn</h4>
+          <ul class="text-xs text-neutral-600 space-y-1.5">
+            <li>• Canva Pro (Banner, Infographic)</li>
+            <li>• CapCut (Video editing &amp; timing)</li>
+            <li>• Kịch bản ngắn &amp; Creative Brief</li>
+          </ul>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-[#f5f4f0] border border-[#e5e3da]">
+          <span class="text-brand-orange font-bold text-xs uppercase block mb-2">02. Modern AI Workflow</span>
+          <h4 class="font-bold text-neutral-900 text-sm mb-3">Tối ưu quy trình bằng AI</h4>
+          <ul class="text-xs text-neutral-600 space-y-1.5">
+            <li>• AI Image: Claude Design, HeyGen</li>
+            <li>• AI Voice: ElevenLabs</li>
+            <li>• Prompting: Claude AI, ChatGPT</li>
+            <li>• Công cụ Auto-subbing tự động</li>
+          </ul>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-[#f5f4f0] border border-[#e5e3da]">
+          <span class="text-brand-orange font-bold text-xs uppercase block mb-2">03. Ops &amp; Coordination</span>
+          <h4 class="font-bold text-neutral-900 text-sm mb-3">Điều phối &amp; Sự kiện</h4>
+          <ul class="text-xs text-neutral-600 space-y-1.5">
+            <li>• Hỗ trợ sự kiện &amp; tài liệu chiến dịch</li>
+            <li>• Salesforce &amp; Zalo OA Broadcast</li>
+            <li>• Meta Business Suite</li>
+            <li>• Chăm sóc &amp; phân loại khách hàng</li>
+          </ul>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-[#f5f4f0] border border-[#e5e3da]">
+          <span class="text-brand-orange font-bold text-xs uppercase block mb-2">04. Data &amp; Reporting</span>
+          <h4 class="font-bold text-neutral-900 text-sm mb-3">Tổng hợp &amp; Đo lường</h4>
+          <ul class="text-xs text-neutral-600 space-y-1.5">
+            <li>• Looker Studio (Dashboard BI)</li>
+            <li>• Google Sheets &amp; MOS Excel</li>
+            <li>• Calculated Fields (SUM/SUM)</li>
+            <li>• Đối soát chi phí &amp; Báo cáo định kỳ</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. LIÊN HỆ -->
+    <section id="contact">
+      <div class="bg-brand-dark text-white rounded-3xl p-8 sm:p-12 shadow-md">
+        <div class="grid md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-7">
+            <span class="text-xs font-bold text-brand-orange tracking-widest uppercase">Thông tin liên hệ</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 mb-3">Sẵn sàng kết nối &amp; ứng tuyển</h2>
+            <p class="text-neutral-400 text-sm leading-relaxed max-w-lg mb-6">
+              Tìm kiếm cơ hội làm việc toàn thời gian tại vị trí <strong>Nhân viên Marketing / Content Marketing / Brand &amp; Event</strong>. Rất mong có cơ hội trao đổi trực tiếp cùng Quý công ty!
+            </p>
+            <div class="space-y-2.5 text-sm">
+              <div class="flex items-center gap-3">
+                <span class="text-brand-orange font-bold w-14">Họ tên:</span>
+                <span class="text-neutral-200 font-medium">Phạm Trương Ngọc Anh</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-brand-orange font-bold w-14">SĐT:</span>
+                <a href="tel:0356504112" class="text-neutral-200 hover:text-white hover:underline font-medium">0356 504 112</a>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-brand-orange font-bold w-14">Email:</span>
+                <a href="mailto:phamtruongngocanh112@gmail.com" class="text-neutral-200 hover:text-white hover:underline font-medium">phamtruongngocanh112@gmail.com</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="md:col-span-5 flex flex-col gap-3">
+            <a href="https://www.linkedin.com/in/ng%E1%BB%8Dc-anh-006553254/" target="_blank" class="w-full py-3.5 px-6 rounded-2xl bg-white/10 hover:bg-white/15 text-white font-medium text-sm flex items-center justify-between transition border border-white/10">
+              <span>Kết nối trên LinkedIn</span>
+              <span>&nearr;</span>
+            </a>
+            <a href="mailto:phamtruongngocanh112@gmail.com" class="w-full py-3.5 px-6 rounded-2xl bg-brand-orange hover:bg-[#d94119] text-white font-semibold text-sm flex items-center justify-between transition">
+              <span>Gửi Email trực tiếp</span>
+              <span>&rarr;</span>
+            </a>
+            <a href="tel:0356504112" class="w-full py-3.5 px-6 rounded-2xl bg-white text-neutral-900 font-bold text-sm flex items-center justify-between hover:bg-neutral-100 transition">
+              <span>Gọi điện thoại: 0356 504 112</span>
+              <span>&#9742;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-6 border-t border-neutral-800 text-xs text-neutral-500 flex flex-col sm:flex-row justify-between gap-3">
+          <div>&copy; 2026 Phạm Trương Ngọc Anh • Marketing &amp; Content Portfolio</div>
+          <div>Cập nhật mới nhất • Tháng 12/2026</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- JAVASCRIPT ĐIỀU KHIỂN THANH TRƯỢT CAROUSEL & BANNER VÀ TỰ ĐỘNG THỬ TẢI ẢNH -->
+  <script>
+    function scrollTrack(id, amount) {
+      const track = document.getElementById(id);
+      if (track) {
+        track.scrollBy({ left: amount, behavior: 'smooth' });
+      }
+    }
+
+    function loadFallback(img, origName) {
+      if (img.dataset.failed) return;
+      const attempts = [
+        encodeURI(origName),
+        'images/' + origName,
+        'images/' + encodeURI(origName),
+        'MDA_Source hình ảnh/video/' + origName,
+        encodeURI('MDA_Source hình ảnh/video/' + origName)
+      ];
+      let step = parseInt(img.dataset.step || '0', 10);
+      if (step < attempts.length) {
+        img.dataset.step = step + 1;
+        img.src = attempts[step];
+      } else {
+        img.dataset.failed = 'true';
+      }
+    }
+  </script>
+
+</body>
+</html>
